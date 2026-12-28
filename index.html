@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>All about Nuttawat</title>
-   
-    <link rel="stylesheet" href="css/styles.css">
+   <!-- ลิงก์ไปยังไฟล์ CSS ภายนอก -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
     <header>
-        <h1>นัชทวัสส์ ศรีาสำอางค์ (ปาย)</h1>
+        <h1>นัชทวัสส์ ศรีสำอางค์ (ปาย)</h1>
         <p>นักศึกษาสาขาวิศวกรรมซอฟต์แวร์ มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา</p>
         <img src="images/nat.jpg" alt="Nuttawat pig" width="200" height="250">
     </header>
@@ -46,10 +46,37 @@
         </section>
     </main> 
 
-    
+    <section id="schedule">
+      <h2>ตารางกิจกรรมและการเรียนรู้ประจำสัปดาห์</h2>
+      <table>
+        <caption>สรุปตารางเวลาการเรียนและกิจกรรมเสริม</caption>
+        <thead>
+          <tr>
+            <th rowspan="2" scope="col">ช่วงวัน</th>
+            <th colspan="2" scope="col">กิจกรรมหลัก</th>
+          </tr>
+          <tr>
+            <th scope="col">ช่วงกลางวัน</th>
+            <th scope="col">ช่วงเย็น / ค่ำ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">จันทร์ - ศุกร์</th>
+            <td>เรียนวิชาวิศวกรรมซอฟต์แวร์</td>
+            <td>ทบทวนโค้ดและทำแล็บ</td>
+          </tr>
+          <tr>
+            <th scope="row">เสาร์ - อาทิตย์</th>
+            <td>ฝึกภาษาจีนกลางและพัฒนาโปรเจกต์ส่วนตัว</td>
+            <td>เล่นบาสเกตบอล / พักผ่อน</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
 
     <!-- ส่วนฟอร์มติดต่อ (มี 4 ช่อง ผูก label for คู่ id และมี name ครบ) -->
-    <section id="contact">
+    <section id="message">
       <h2>ส่งข้อความถึงฉัน</h2>
       <form action="#" method="get">
         <p>
@@ -80,10 +107,10 @@
       </form>
     </section>
 
-  </main>
+  
 
   <footer>
-    <p>ติดตามผลงานและช่องทางติดต่อ:</p>
+    <p>ติดตามผลงานและช่องทางติดต่อ</p>
     <ul>
       <li><a href="https://github.com/pai-Sri" target="_blank" rel="noopener">GitHub</a></li>
       <li><a href="https://www.instagram.com/nas_ank/" target="_blank" rel="noopener">Instagram</a></li>
