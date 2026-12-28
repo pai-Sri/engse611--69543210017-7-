@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All about Nuttawat</title>
+   
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>นัชทวัสส์ ศรีาสำอางค์ (ปาย)</h1>
+        <p>นักศึกษาสาขาวิศวกรรมซอฟต์แวร์ มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา</p>
+        <img src="images/nat.jpg" alt="Nuttawat pig" width="200" height="250">
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>สวัสดีครับ ผมชื่อ นัชทวัสส์ ศรีาสำอางค์ (ปาย) เป็นนักศึกษาสาขาวิศวกรรมซอฟต์แวร์ มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา ผมสนใจในการพัฒนาโปรแกรมและเทคโนโลยีใหม่ ๆ และมีความตั้งใจที่จะเรียนรู้และพัฒนาตนเองในด้านนี้อย่างต่อเนื่อง</p>
+        </section>
+
+        <section id="hobbies">
+            <h2>Hobbies</h2>
+            <ul>
+                <li>การเขียนโปรแกรม</li>
+                <li>การเล่นเกม</li>
+                <li>การอ่านหนังสือเกี่ยวกับเทคโนโลยี</li>
+                <li>การออกกำลังกาย</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email: nuttawat.srisamank@live.rmutl.ac.th</p>
+            <p>Phone: +66 095 690 1138</p>
+        </section>
+    </main> 
+
+    
+
+    <!-- ส่วนฟอร์มติดต่อ (มี 4 ช่อง ผูก label for คู่ id และมี name ครบ) -->
+    <section id="contact">
+      <h2>ส่งข้อความถึงฉัน</h2>
+      <form action="#" method="get">
+        <p>
+          <label for="visitor-name">ชื่อผู้ติดต่อ:</label><br>
+          <input type="text" id="visitor-name" name="visitor_name" required placeholder="กรอกชื่อของคุณ">
+        </p>
+
+        <p>
+          <label for="visitor-email">อีเมล:</label><br>
+          <input type="email" id="visitor-email" name="visitor_email" required placeholder="name@example.com">
+        </p>
+
+        <p>
+          <label for="topic">หัวข้อที่ต้องการติดต่อ:</label><br>
+          <select id="topic" name="topic">
+            <option value="study">แลกเปลี่ยนเรื่องการเรียน / โค้ด</option>
+            <option value="project">ชวนทำโปรเจกต์</option>
+            <option value="other">เรื่องทั่วไป</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="message">ข้อความ:</label><br>
+          <textarea id="message" name="message" rows="4" required placeholder="พิมพ์ข้อความที่นี่..."></textarea>
+        </p>
+
+        <button type="submit">ส่งข้อความ</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>ติดตามผลงานและช่องทางติดต่อ:</p>
+    <ul>
+      <li><a href="https://github.com/pai-Sri" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+    </ul>
+    <p>&copy; 2026 นัชทวัสส์ ศรีสำอางค์</p>
+  </footer>
+
+    
+</body>
+</html>
